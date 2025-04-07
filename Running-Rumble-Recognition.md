@@ -28,6 +28,8 @@ Prepare/Adjust the participants seated position
 Psychophysiology recording
 > Start recording and check quality of signals. Check the stethoscope is recording sounds.
 
+***
+
 # Running the task: 
 Select the task from the PsychoPy Runner window and press PLAY.
 
