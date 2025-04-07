@@ -1,4 +1,4 @@
-# In preparation for the experimental session
+### In preparation for the experimental session
 Your participant should arrive to the testing session having fasted for the past 3 hours. 
 
 # Preparing to run the task
