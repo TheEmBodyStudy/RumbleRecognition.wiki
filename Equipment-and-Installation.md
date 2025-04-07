@@ -19,7 +19,7 @@ We use equipment from [CED](https://ced.co.uk/).
 # Installation:
 
 ### Task Code: 
-To run this task you will need to install [PsychoPy](https://www.psychopy.org/download.html), and to clone this repository to your local environment.
+To run this task you will need to install [PsychoPy](https://www.psychopy.org/download.html), and to clone this repository to your local environment (https://github.com/Hannah-Savage/RumbleRecognition.wiki.git).
 
 ### Electronic Stethoscope
 Turn off the automatic timer (You can read how to do that [here](https://www.oaktreeproducts.com/img/product/description/TL-One%20user%20manual.pdf) on page 15 "Constant On Mode - Disabling Auto Shutoff"), and ensure the device is fully charged before use. 
