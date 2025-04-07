@@ -4,7 +4,7 @@
 To run this task you will need to install [PsychoPy](https://www.psychopy.org/download.html). Clone this repository to your local environment.
 
 ## Electronic Stethoscope
-The [Thinklabs One electronic stethoscope](https://www.thinklabs.com/stethoscopes) comes with a 
+We use the [Thinklabs One electronic stethoscope](https://www.thinklabs.com/stethoscopes).
 
 You will also need to turn off the automatic timer (You can watch how to do that [here](https://www.oaktreeproducts.com/img/product/description/TL-One%20user%20manual.pdf)) on page 15 "Constant On Mode - Disabling Auto Shutoff", and ensure the device is fully charged before use. 
 Set your settings to the following: 
