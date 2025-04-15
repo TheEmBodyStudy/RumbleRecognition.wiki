@@ -59,6 +59,6 @@ Progress through the task, as directed on the screen.
 
 ### Output
 Running the task should generate in the specified directory: 
-- sub-###_gastric_stethoscope.log
-- sub-###_gastric_stethoscope.tsv
+- rumble_recognition.log
+- sub-###_rumble_recognition.tsv
 
