@@ -1,14 +1,14 @@
 # Equipment:
-## Electronic Stethoscope
+### 🩺 Electronic Stethoscope 
 We use the [Thinklabs One electronic stethoscope](https://www.thinklabs.com/stethoscopes). Additionally, you will need:
 * USB Audio Device with separate Mic and Headphone jacks 
 * A 3.5mm Male-to-Male Audio Cable
 
-### Drinks
+### 🥛 Drinks
 * 200ml [Sparkling water](https://www.buxtonwater.co.uk/bottled-water/sparkling)
-* 200ml [High protein meal replacement shake (Black Edition Unflavoured Unsweetened Huel)](https://uk.huel.com/products/huel-black-edition?variantId=2515003d-8d12-4d63-9de7-75c5da524487)
+* 200ml [High protein meal replacement shake (Black Edition Unflavoured Unsweetened Huel)](https://uk.huel.com/products/huel-black-edition?variantId=2515003d-8d12-4d63-9de7-75c5da524487) 
 
-### Physiological Recording Equipment
+### 🌡️Physiological Recording Equipment
 We use equipment from [CED](https://ced.co.uk/).
 * [1902 isolated pre-amplifier](https://ced.co.uk/products/1902in)
 * [Power1401-3A](https://ced.co.uk/products/pow3in)
@@ -18,10 +18,10 @@ We use equipment from [CED](https://ced.co.uk/).
 
 # Installation:
 
-### Task Code: 
+### 🖥️ Task Code: 
 To run this task you will need to install [PsychoPy](https://www.psychopy.org/download.html), and to clone this repository to your local environment.
 
-### Electronic Stethoscope
+### 🩺 Electronic Stethoscope
 Turn off the automatic timer (You can read how to do that [here](https://www.oaktreeproducts.com/img/product/description/TL-One%20user%20manual.pdf) on page 15 "Constant On Mode - Disabling Auto Shutoff"), and ensure the device is fully charged before use. 
 Set your stethoscopes settings to the following: 
 * Filter setting = 1 [30Hz - 500Hz]
